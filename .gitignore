@@ -2,3 +2,4 @@
 bin/
 a.out
 *.dSYM/
+.zed/
